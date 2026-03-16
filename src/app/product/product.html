@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Card Neon Glow Pulse — Animated CSS Hover Effects, No Framework</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="header">
+  <div class="h-tag">Hover to See Pulse Effect</div>
+  <h1>Neon Glow Pulse Cards</h1>
+  <p>CSS animated pulse rings + glow halo using CSS <code style="background:rgba(99,102,241,.15);padding:1px 6px;border-radius:4px;color:#818cf8">@property</code>. Hover each card.</p>
+</div>
+@for (item of products; track item.name) {
+<div class="cards">
+  <div class="pcard ci">
+    <div class="pulse-ring"></div><div class="pulse-ring"></div>
+    <div class="pcard-body">
+      <div class="pimg"><div class="pimg-glow"></div><div class="badge">✨ New</div><div class="pimg-subject">🎮</div></div>
+      <div class="pinfo">
+        <div class="pbrand">ArcadeX</div>
+        <div class="pname">Phantom Controller</div>
+        <div class="pdesc">Haptic feedback, 100hr battery, adaptive triggers for next-gen gaming.</div>
+        <div class="pquick"><div class="pqdot on" style="background:#6366f1"></div><div class="pqdot" style="background:#1e1b4b"></div><div class="pqdot" style="background:#ede9fe"></div></div>
+        <div class="pmeta"><div><span class="pstars">★★★★★</span><span class="prating">4.9</span></div><div><span class="pprice">$89</span><span class="pprice-old">$119</span></div></div>
+        <button class="pcta">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <div class="pcard cm">
+    <div class="pulse-ring"></div><div class="pulse-ring"></div>
+    <div class="pcard-body">
+      <div class="pimg"><div class="pimg-glow"></div><div class="badge">🔥 Hot</div><div class="pimg-subject">👟</div></div>
+      <div class="pinfo">
+        <div class="pbrand">NovaSport</div>
+        <div class="pname">Air Dash Pro</div>
+        <div class="pdesc">Carbon fibre sole, breathable mesh upper, reactive foam midsole.</div>
+        <div class="pquick"><div class="pqdot on" style="background:#ec4899"></div><div class="pqdot" style="background:#f43f5e"></div><div class="pqdot" style="background:#fff"></div></div>
+        <div class="pmeta"><div><span class="pstars">★★★★★</span><span class="prating">4.8</span></div><div><span class="pprice">$149</span></div></div>
+        <button class="pcta">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <div class="pcard ct">
+    <div class="pulse-ring"></div><div class="pulse-ring"></div>
+    <div class="pcard-body">
+      <div class="pimg"><div class="pimg-glow"></div><div class="badge">💎 Pro</div><div class="pimg-subject">📷</div></div>
+      <div class="pinfo">
+        <div class="pbrand">LensCraft</div>
+        <div class="pname">Iris 4K Camera</div>
+        <div class="pdesc">120MP sensor, 8K video, AI scene recognition, 5-axis stabilization.</div>
+        <div class="pquick"><div class="pqdot on" style="background:#14b8a6"></div><div class="pqdot" style="background:#1e3a3a"></div><div class="pqdot" style="background:#f0fdfa"></div></div>
+        <div class="pmeta"><div><span class="pstars">★★★★★</span><span class="prating">5.0</span></div><div><span class="pprice">$599</span><span class="pprice-old">$799</span></div></div>
+        <button class="pcta">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+} @empty {
+<li>There are no items.</li>
+}
+<footer class="am-credit-dark">
+  <div class="am-left"><span>⚡</span><span>Built by <strong>Ahmod Musa</strong></span><span class="am-sep">·</span><span style="font-size:11px;color:#1e293b">Premium UI Components</span></div>
+  <div class="am-links"><a href="https://www.fiverr.com/ahmodmusa/" class="am-fiverr" target="_blank">💼 Hire Me</a><a href="https://ahmosmusa.com" target="_blank">🌐 Website</a><a href="https://codepen.io/Ahmod-Musa" target="_blank">CodePen</a></div>
+</footer>
+</body>
+</html>
+
+
+
+

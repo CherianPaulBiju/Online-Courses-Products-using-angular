@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials Layout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 50px 0;
+        }
+
+        .section-subheadline {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.85rem;
+            color: #6c757d;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .section-headline {
+            color: #157347; /* Dark Teal color from image */
+            font-family: serif;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .testimonial-card {
+            background-color: #f4f9f7; /* Very light teal background */
+            border: none;
+            border-radius: 12px;
+            padding: 30px;
+            height: 100%;
+            transition: transform 0.2s;
+        }
+
+        .testimonial-text {
+            color: #444;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-style: normal;
+        }
+
+        .author-container {
+            display: flex;
+            align-items: center;
+            margin-top: auto;
+        }
+
+        .author-img {
+            width: 40px;
+            height: 40px;
+            background-color: #d1d9d7;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+
+        .author-name {
+            font-weight: 700;
+            color: #333;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="text-start ps-3">
+        <p class="section-subheadline">TESTIMONIALS</p>
+        <h2 class="section-headline">What People Are Saying</h2>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Freelancing is a constantly moving beast that is always growing, shaking, and shifting - the newsletter helps me keep an eye on where industry changes are happening as well as potential updates to my work processes and opportunities."</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">B Soth</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"My trajectory of my career has evolved since subscribing! Opportunities galore right on my doorstep. These email weekly empower me and have been great source of inspiration and motivation."</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">Cilla</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"It makes it a lot easier to find jobs to share with my fellow freelancers. No more hopping around from site to site, trying to find freelance positions in all kinds of different places. Your newsletter has them all!"</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">Marilyn Starkenberg</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"This is the newsletter that I always open because it is full of opportunities. I also appreciate how often you ask job posters about their rates - it makes me feel like you are looking out for your list."</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">Sharon</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"I like Freelance Opportunities because it provides me with encouragement on top of the opportunities that the person putting the newsletter together takes the time to accumulate and share."</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">Ashlee Reyes</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Freelance Opportunities is one of the highlights of my week! The jobs are well-researched and her mid-week check-in is extremely insightful and helpful. I highly recommend subscribing!"</p>
+                <div class="author-container">
+                    <div class="author-img">
+                        <svg width="20" height="20" fill="#888" viewBox="0 0 16 16"><path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+                    </div>
+                    <span class="author-name">Markey Battle</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
